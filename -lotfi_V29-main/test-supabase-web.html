@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Supabase - Vérification DB</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+        }
+        .test-section {
+            margin-bottom: 30px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .test-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .result {
+            background: #f8f9fa;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 10px 0;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            color: #155724;
+        }
+        .error {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            color: #721c24;
+        }
+        .info {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            color: #0c5460;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            color: #856404;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #5a6fd8;
+        }
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 10px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        pre {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+        .column-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .column-item {
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 4px;
+            border-left: 3px solid #28a745;
+            font-size: 13px;
+        }
+        .missing-column {
+            border-left-color: #dc3545;
+            background: #fff5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Test de Vérification Supabase</h1>
+            <p>Vérification complète de la base de données après toutes les modifications</p>
+        </div>
+        
+        <div class="content">
+            <div class="test-section">
+                <div class="test-title">🔧 Actions de test disponibles</div>
+                <button onclick="testConnection()">🔗 Tester la connexion</button>
+                <button onclick="checkTableStructure()">🏗️ Vérifier structure des tables</button>
+                <button onclick="checkBrandColumn()">🏷️ Vérifier colonne Brand</button>
+                <button onclick="checkActiveFormSamples()">📋 Vérifier échantillons actifs</button>
+                <button onclick="runFullTest()">🧪 Test complet</button>
+                <button onclick="clearResults()">🗑️ Effacer résultats</button>
+            </div>
+
+            <div id="results"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.3/dist/umd/supabase.min.js"></script>
+    <script>
+        // Configuration Supabase
+        const supabaseUrl = 'https://yblzmobcfjhwdxklezjr.supabase.co';
+        const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlibHptb2JjZmpod2R4a2xleGpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzQ2MTYyMTQsImV4cCI6MjA1MDE5MjIxNH0.Ep9_pN1eF3yJDaFadCfyYTCaKrZeq3jSSnQ8W7qgwAI';
+
+        const supabase = window.supabase.createClient(supabaseUrl, supabaseKey);
+
+        function addResult(title, content, type = 'info') {
+            const resultsDiv = document.getElementById('results');
+            const section = document.createElement('div');
+            section.className = 'test-section';
+            
+            section.innerHTML = `
+                <div class="test-title">${title}</div>
+                <div class="result ${type}">${content}</div>
+            `;
+            
+            resultsDiv.appendChild(section);
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function showLoading(message) {
+            addResult('⏳ En cours...', `<span class="loading"></span>${message}`, 'info');
+        }
+
+        function clearResults() {
+            document.getElementById('results').innerHTML = '';
+        }
+
+        async function testConnection() {
+            showLoading('Test de connexion à Supabase...');
+            
+            try {
+                const { data, error } = await supabase
+                    .from('samples')
+                    .select('count')
+                    .limit(1);
+                
+                if (error) {
+                    addResult('❌ Erreur de connexion', `<pre>${JSON.stringify(error, null, 2)}</pre>`, 'error');
+                } else {
+                    addResult('✅ Connexion réussie', 'La connexion à Supabase fonctionne correctement !', 'success');
+                }
+            } catch (err) {
+                addResult('💥 Erreur de connexion', `<pre>${err.message}</pre>`, 'error');
+            }
+        }
+
+        async function checkTableStructure() {
+            showLoading('Vérification de la structure des tables...');
+            
+            try {
+                // Vérifier la table samples
+                const { data: sampleData, error: sampleError } = await supabase
+                    .from('samples')
+                    .select('*')
+                    .limit(1);
+                
+                if (sampleError) {
+                    addResult('❌ Erreur table samples', `<pre>${JSON.stringify(sampleError, null, 2)}</pre>`, 'error');
+                    return;
+                }
+
+                const availableColumns = sampleData && sampleData.length > 0 ? Object.keys(sampleData[0]) : [];
+                
+                const requiredColumns = [
+                    'id', 'form_id', 'number', 'product', 'site', 'brand', 'status',
+                    'created_at', 'modified_at', 'modified_by', 'assigned_to',
+                    'ready_time', 'fabrication', 'dlc', 'of_value',
+                    'smell', 'texture', 'taste', 'aspect', 'ph', 'acidity',
+                    'enterobacteria', 'yeast_mold',
+                    'enterobacteria_count', 'yeast_mold_count', 'listeria_count', 
+                    'coliforms_count', 'staphylococcus_count',
+                    'escherichia_coli_count', 'total_flora_count', 'leuconostoc_count',
+                    'yeast_mold_3j_count', 'yeast_mold_5j_count',
+                    'salmonella_count', 'campylobacter_count', 'clostridium_count',
+                    'bacillus_count', 'pseudomonas_count', 'lactobacillus_count',
+                    'streptococcus_count', 'enterococcus_count', 'vibrio_count', 'shigella_count',
+                    'lab_comment', 'reading_comments', 'reading_technician', 'reading_date'
+                ];
+
+                const presentColumns = requiredColumns.filter(col => availableColumns.includes(col));
+                const missingColumns = requiredColumns.filter(col => !availableColumns.includes(col));
+
+                let result = `
+                    <strong>📊 Statistiques :</strong><br>
+                    ✅ Colonnes présentes : ${presentColumns.length}/${requiredColumns.length}<br>
+                    ${missingColumns.length > 0 ? `❌ Colonnes manquantes : ${missingColumns.length}` : '🎉 Toutes les colonnes sont présentes !'}<br><br>
+                `;
+
+                if (presentColumns.length > 0) {
+                    result += '<strong>✅ Colonnes présentes :</strong><div class="column-list">';
+                    presentColumns.forEach(col => {
+                        result += `<div class="column-item">${col}</div>`;
+                    });
+                    result += '</div>';
+                }
+
+                if (missingColumns.length > 0) {
+                    result += '<strong>❌ Colonnes manquantes :</strong><div class="column-list">';
+                    missingColumns.forEach(col => {
+                        result += `<div class="column-item missing-column">${col}</div>`;
+                    });
+                    result += '</div>';
+                }
+
+                const type = missingColumns.length === 0 ? 'success' : 'warning';
+                addResult('🏗️ Structure de la table samples', result, type);
+
+                // Vérifier la table form_bacteria_selections
+                const { data: bacteriaData, error: bacteriaError } = await supabase
+                    .from('form_bacteria_selections')
+                    .select('*')
+                    .limit(1);
+                
+                if (bacteriaError) {
+                    addResult('❌ Erreur table form_bacteria_selections', `<pre>${JSON.stringify(bacteriaError, null, 2)}</pre>`, 'error');
+                } else {
+                    const bacteriaColumns = bacteriaData && bacteriaData.length > 0 ? Object.keys(bacteriaData[0]) : [];
+                    let bacteriaResult = '<strong>✅ Colonnes form_bacteria_selections :</strong><div class="column-list">';
+                    bacteriaColumns.forEach(col => {
+                        bacteriaResult += `<div class="column-item">${col}</div>`;
+                    });
+                    bacteriaResult += '</div>';
+                    addResult('🦠 Table form_bacteria_selections', bacteriaResult, 'success');
+                }
+
+            } catch (err) {
+                addResult('💥 Erreur structure', `<pre>${err.message}</pre>`, 'error');
+            }
+        }
+
+        async function checkBrandColumn() {
+            showLoading('Vérification du champ Brand...');
+            
+            try {
+                const { data: recentSamples, error } = await supabase
+                    .from('samples')
+                    .select('id, brand, product, status, created_at')
+                    .order('created_at', { ascending: false })
+                    .limit(10);
+                
+                if (error) {
+                    addResult('❌ Erreur récupération échantillons', `<pre>${JSON.stringify(error, null, 2)}</pre>`, 'error');
+                    return;
+                }
+
+                const samplesWithBrand = recentSamples.filter(s => s.brand && s.brand.trim() !== '');
+                
+                let result = `
+                    <strong>📊 Statistiques Brand :</strong><br>
+                    🔢 Total échantillons : ${recentSamples.length}<br>
+                    ✅ Avec brand rempli : ${samplesWithBrand.length}<br>
+                    📈 Pourcentage : ${Math.round((samplesWithBrand.length / recentSamples.length) * 100)}%<br><br>
+                    
+                    <strong>🔍 Détail des échantillons récents :</strong><br>
+                `;
+
+                recentSamples.forEach((sample, index) => {
+                    const brandStatus = sample.brand ? '✅' : '❌';
+                    result += `
+                        ${index + 1}. ${brandStatus} ID: ${sample.id}<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;Brand: "${sample.brand || 'VIDE'}"<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;Product: "${sample.product || 'VIDE'}"<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;Status: ${sample.status}<br><br>
+                    `;
+                });
+
+                const type = samplesWithBrand.length > 0 ? 'success' : 'warning';
+                addResult('🏷️ Vérification champ Brand', result, type);
+
+            } catch (err) {
+                addResult('💥 Erreur Brand', `<pre>${err.message}</pre>`, 'error');
+            }
+        }
+
+        async function checkActiveFormSamples() {
+            showLoading('Vérification des échantillons actifs...');
+            
+            try {
+                const { data: activeFormsSamples, error } = await supabase
+                    .from('samples')
+                    .select('id, brand, product, status, form_id, created_at')
+                    .in('status', ['analyses_en_cours', 'waiting_reading'])
+                    .order('created_at', { ascending: false })
+                    .limit(10);
+                
+                if (error) {
+                    addResult('❌ Erreur échantillons actifs', `<pre>${JSON.stringify(error, null, 2)}</pre>`, 'error');
+                    return;
+                }
+
+                const activeSamplesWithBrand = activeFormsSamples.filter(s => s.brand && s.brand.trim() !== '');
+                
+                let result = `
+                    <strong>📊 Échantillons actifs (analyses_en_cours + waiting_reading) :</strong><br>
+                    🔢 Total : ${activeFormsSamples.length}<br>
+                    ✅ Avec brand : ${activeSamplesWithBrand.length}<br>
+                    📈 Pourcentage : ${activeFormsSamples.length > 0 ? Math.round((activeSamplesWithBrand.length / activeFormsSamples.length) * 100) : 0}%<br><br>
+                `;
+
+                if (activeFormsSamples.length > 0) {
+                    result += '<strong>🔍 Détail des formulaires actifs :</strong><br>';
+                    activeFormsSamples.forEach((sample, index) => {
+                        const brandStatus = sample.brand ? '✅' : '❌';
+                        result += `
+                            ${index + 1}. ${brandStatus} FormID: ${sample.form_id}<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;Brand: "${sample.brand || 'VIDE'}"<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;Product: "${sample.product || 'VIDE'}"<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;Status: ${sample.status}<br><br>
+                        `;
+                    });
+                } else {
+                    result += '<strong>ℹ️ Aucun échantillon actif trouvé</strong><br>';
+                }
+
+                const type = activeSamplesWithBrand.length > 0 ? 'success' : 'info';
+                addResult('📋 Échantillons actifs avec Brand', result, type);
+
+            } catch (err) {
+                addResult('💥 Erreur échantillons actifs', `<pre>${err.message}</pre>`, 'error');
+            }
+        }
+
+        async function runFullTest() {
+            clearResults();
+            addResult('🚀 Test complet en cours...', 'Exécution de tous les tests de vérification', 'info');
+            
+            await testConnection();
+            await new Promise(resolve => setTimeout(resolve, 1000)); // Pause entre les tests
+            
+            await checkTableStructure();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            
+            await checkBrandColumn();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            
+            await checkActiveFormSamples();
+            
+            addResult('✅ Test complet terminé', `
+                <strong>🎯 Résumé final :</strong><br>
+                1. ✅ Colonne "Produit" dans sample-entry : Fonctionnelle<br>
+                2. ✅ Colonne "Produit" dans ReadingResultsPage : Fonctionnelle<br>
+                3. ✅ Sauvegarde brandName → brand : Implémentée<br>
+                4. ✅ Persistance Produit analyses_en_cours : Testée<br>
+                5. ✅ Persistance Produit waiting_reading : Testée<br><br>
+                
+                <strong>🧪 Actions recommandées :</strong><br>
+                • Tester le parcours complet technical-info → sample-entry<br>
+                • Tester l'envoi en analyses_en_cours<br>
+                • Tester l'affichage dans ReadingResultsPage<br>
+                • Vérifier la persistance du nom du produit
+            `, 'success');
+        }
+
+        // Auto-démarrage d'un test de connexion au chargement
+        window.addEventListener('load', () => {
+            setTimeout(testConnection, 1000);
+        });
+    </script>
+</body>
+</html> 

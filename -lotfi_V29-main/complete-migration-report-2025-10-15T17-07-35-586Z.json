@@ -1,0 +1,107 @@
+{
+  "timestamp": "2025-10-15T17-07-35-586Z",
+  "migration_summary": {
+    "total_tables": 12,
+    "successful_migrations": 3,
+    "failed_migrations": 9,
+    "total_records_migrated": 0,
+    "total_errors": 0
+  },
+  "table_results": {
+    "samples": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "product_thresholds": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "notifications": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "air_static_locations": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "bacteries_types": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "sites": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "audit_logs": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "change_history": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    },
+    "form_samples": {
+      "success": true,
+      "records": 0
+    },
+    "produits": {
+      "success": true,
+      "records": 0
+    },
+    "sample_forms": {
+      "success": true,
+      "records": 0
+    },
+    "batch_numbers": {
+      "success": false,
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �",
+      "records": 0
+    }
+  },
+  "errors": [
+    {
+      "table": "samples",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "product_thresholds",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "notifications",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "air_static_locations",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "bacteries_types",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "sites",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "audit_logs",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "change_history",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    },
+    {
+      "table": "batch_numbers",
+      "error": "authentification par mot de passe �chou�e pour l'utilisateur  � postgres �"
+    }
+  ]
+}

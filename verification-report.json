@@ -1,0 +1,56 @@
+{
+  "verification_date": "2025-10-15T16:26:09.891Z",
+  "source_file": "supabase-full-data-2025-10-15T16-23-16-647Z.json",
+  "total_checks": 5,
+  "passed_checks": 5,
+  "checks": [
+    {
+      "name": "Nombre d'enregistrements",
+      "passed": true
+    },
+    {
+      "name": "Intégrité des IDs",
+      "passed": true
+    },
+    {
+      "name": "Répartition par statut",
+      "passed": true
+    },
+    {
+      "name": "Répartition par résultat",
+      "passed": true
+    },
+    {
+      "name": "Structure de table",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "source": 11,
+    "database": 11
+  },
+  "status_distribution": {
+    "source": {
+      "archived": 8,
+      "waiting_reading": 1,
+      "analyses_en_cours": 2
+    },
+    "database": {
+      "archived": 8,
+      "analyses_en_cours": 2,
+      "waiting_reading": 1
+    }
+  },
+  "result_distribution": {
+    "source": {
+      "Conforme": 5,
+      "Non-conforme": 3,
+      "null": 3
+    },
+    "database": {
+      "Conforme": 5,
+      "null": 3,
+      "Non-conforme": 3
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "timestamp": "2025-10-15T16-59-07-521Z",
+  "tables": {},
+  "totalTables": 0,
+  "totalRecords": 0,
+  "errors": [
+    {
+      "table": "samples",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "product_thresholds",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "notifications",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "air_static_locations",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "bacteries_types",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "sites",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "users",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "forms",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "analyses",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "reports",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "settings",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "audit_logs",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "permissions",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "table": "roles",
+      "error": "TypeError: fetch failed"
+    }
+  ]
+}

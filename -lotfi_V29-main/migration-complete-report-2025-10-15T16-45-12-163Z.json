@@ -1,0 +1,1058 @@
+{
+  "timestamp": "2025-10-15T16-45-12-163Z",
+  "tables": {
+    "samples": {
+      "status": "success",
+      "records": 11,
+      "total": 11
+    },
+    "product_thresholds": {
+      "status": "success",
+      "records": 0,
+      "total": 62
+    },
+    "notifications": {
+      "status": "success",
+      "records": 0,
+      "total": 142
+    },
+    "air_static_locations": {
+      "status": "success",
+      "records": 33,
+      "total": 33
+    },
+    "bacteries_types": {
+      "status": "success",
+      "records": 9,
+      "total": 9
+    },
+    "sites": {
+      "status": "success",
+      "records": 3,
+      "total": 3
+    }
+  },
+  "totalMigrated": 56,
+  "errors": [
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "product_thresholds",
+      "record": 1,
+      "error": "la colonne « min_value » de la relation « product_thresholds » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    },
+    {
+      "table": "notifications",
+      "record": 1,
+      "error": "la colonne « sample_id » de la relation « notifications » n'existe pas"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-10-15T16-47-37-553Z",
+  "tables": {
+    "samples": {
+      "originalCount": 11,
+      "pgCount": 11,
+      "countMatch": true,
+      "columnsCount": 48,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    },
+    "product_thresholds": {
+      "originalCount": 62,
+      "pgCount": 62,
+      "countMatch": true,
+      "columnsCount": 10,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    },
+    "notifications": {
+      "originalCount": 142,
+      "pgCount": 142,
+      "countMatch": true,
+      "columnsCount": 7,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    },
+    "air_static_locations": {
+      "originalCount": 33,
+      "pgCount": 33,
+      "countMatch": true,
+      "columnsCount": 10,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    },
+    "bacteries_types": {
+      "originalCount": 9,
+      "pgCount": 9,
+      "countMatch": true,
+      "columnsCount": 7,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    },
+    "sites": {
+      "originalCount": 3,
+      "pgCount": 3,
+      "countMatch": true,
+      "columnsCount": 4,
+      "sampleVerified": 3,
+      "dataIntegrityIssues": 0
+    }
+  },
+  "totalVerified": 260,
+  "issues": [],
+  "summary": {
+    "tablesChecked": 6,
+    "recordsVerified": 260,
+    "integrityIssues": 0
+  }
+}

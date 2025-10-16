@@ -1,0 +1,1327 @@
+{
+  "timestamp": "2025-10-15T17:13:27.981Z",
+  "total_tables_verified": 12,
+  "tables_with_data": 6,
+  "tables_empty": 6,
+  "total_records": 260,
+  "table_details": {
+    "air_static_locations": {
+      "record_count": 33,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "site",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "lieu",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "zone",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "volume_prelevement",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "limite_max",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "comparison_operator",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": 20,
+          "site": "R1",
+          "lieu": "PSM II",
+          "zone": "Blanche",
+          "volume_prelevement": 250,
+          "limite_max": 50,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:14:45.387Z",
+          "updated_at": "2025-10-15T08:15:00.875Z"
+        },
+        {
+          "id": 21,
+          "site": "R1",
+          "lieu": "SAS HYGIENE",
+          "zone": "Propre",
+          "volume_prelevement": 250,
+          "limite_max": 100,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:18:31.462Z",
+          "updated_at": "2025-10-15T08:18:31.462Z"
+        },
+        {
+          "id": 22,
+          "site": "R1",
+          "lieu": "MATURATION/CONDITIONNEMENT (Coté maturation)",
+          "zone": "Propre",
+          "volume_prelevement": 250,
+          "limite_max": 100,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:19:16.916Z",
+          "updated_at": "2025-10-15T08:19:16.916Z"
+        },
+        {
+          "id": 23,
+          "site": "R1",
+          "lieu": "MATURATION/CONDITIONNEMENT (Coté ATIA)",
+          "zone": "Propre",
+          "volume_prelevement": 250,
+          "limite_max": 100,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:19:46.669Z",
+          "updated_at": "2025-10-15T08:19:46.669Z"
+        },
+        {
+          "id": 24,
+          "site": "R1",
+          "lieu": "INTERIEUR CONDITIONNEUSE ATIA",
+          "zone": "Blanche",
+          "volume_prelevement": 500,
+          "limite_max": 0,
+          "comparison_operator": "=",
+          "is_active": true,
+          "created_at": "2025-10-15T08:21:22.324Z",
+          "updated_at": "2025-10-15T08:26:04.170Z"
+        }
+      ]
+    },
+    "audit_logs": {
+      "record_count": 0,
+      "column_count": 14,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "table_name",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "record_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "action",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "old_values",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "new_values",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "user_id",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "ip_address",
+          "type": "inet",
+          "nullable": true
+        },
+        {
+          "name": "user_agent",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "session_id",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "timestamp",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "change_reason",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "change_category",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "impact_level",
+          "type": "character varying",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "bacteries_types": {
+      "record_count": 9,
+      "column_count": 7,
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false
+        },
+        {
+          "name": "nom",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "nom_technique",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "unite",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "actif",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": "7bc3f2fd-1cbe-49b1-93d6-7d4d6c721cfb",
+          "nom": "Entérobactéries",
+          "nom_technique": "Enterobacteriaceae",
+          "description": "Famille de bactéries Gram-négatives - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T12:21:09.346Z"
+        },
+        {
+          "id": "c7f40270-63bc-4b83-90d2-298a9d013228",
+          "nom": "Escherichia coli",
+          "nom_technique": "Escherichia coli",
+          "description": "Escherichia coli - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T12:21:09.346Z"
+        },
+        {
+          "id": "ca0c1b66-2c45-4843-9ad3-334f433d546c",
+          "nom": "Coliformes totaux",
+          "nom_technique": "Total Coliforms",
+          "description": "Coliformes totaux - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T12:21:09.346Z"
+        },
+        {
+          "id": "6c4d7a88-49f7-4d19-b6e3-e91f5b43a708",
+          "nom": "Staphylocoques",
+          "nom_technique": "Staphylococcus",
+          "description": "Staphylocoques coagulase positive - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T12:21:09.346Z"
+        },
+        {
+          "id": "521f9fb9-21c2-4e1e-be12-aef3b61faf08",
+          "nom": "Listeria",
+          "nom_technique": "Listeria monocytogenes",
+          "description": "Listeria monocytogenes - Délai: 2j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T12:21:09.346Z"
+        }
+      ]
+    },
+    "batch_numbers": {
+      "record_count": 0,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "batch_number",
+          "type": "character varying",
+          "nullable": false
+        },
+        {
+          "name": "product_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "production_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "expiry_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "site_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "created_by",
+          "type": "character varying",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "change_history": {
+      "record_count": 0,
+      "column_count": 16,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "table_name",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "record_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "action",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "old_values",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "new_values",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "user_id",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "timestamp",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "change_reason",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "sample_id",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "form_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "field_name",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "old_value",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "new_value",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "changed_by",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "changed_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "form_samples": {
+      "record_count": 0,
+      "column_count": 5,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "form_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "sample_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "notifications": {
+      "record_count": 142,
+      "column_count": 7,
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false
+        },
+        {
+          "name": "sample_id",
+          "type": "uuid",
+          "nullable": true
+        },
+        {
+          "name": "sample_number",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "message",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "read",
+          "type": "boolean",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": "9821cbf3-9686-4714-8254-f81914dbe6cb",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "L'échantillon 01 () nécessite une analyse des entérobactéries (24h écoulées)",
+          "type": "warning",
+          "created_at": "2025-10-15T08:01:26.560Z",
+          "read": false
+        },
+        {
+          "id": "256a0de4-f20e-469e-a516-f15b5f4aa8c1",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "URGENT: L'échantillon 01 () nécessite une analyse des levures/moisissures (5 jours écoulés)",
+          "type": "urgent",
+          "created_at": "2025-10-15T08:01:26.560Z",
+          "read": false
+        },
+        {
+          "id": "d61455a2-e0f8-42cc-af32-987857468f8c",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "L'échantillon 01 () nécessite une analyse des entérobactéries (24h écoulées)",
+          "type": "warning",
+          "created_at": "2025-10-15T08:01:34.451Z",
+          "read": false
+        },
+        {
+          "id": "999f9f0e-eeaa-4318-9242-458c7d0f5dd8",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "URGENT: L'échantillon 01 () nécessite une analyse des levures/moisissures (5 jours écoulés)",
+          "type": "urgent",
+          "created_at": "2025-10-15T08:01:34.451Z",
+          "read": false
+        },
+        {
+          "id": "34f69f78-9f4d-4b2a-bd82-ecf816fd5abe",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "L'échantillon 01 () nécessite une analyse des entérobactéries (24h écoulées)",
+          "type": "warning",
+          "created_at": "2025-10-15T08:01:43.510Z",
+          "read": false
+        }
+      ]
+    },
+    "product_thresholds": {
+      "record_count": 62,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false
+        },
+        {
+          "name": "site",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "product_brand",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "parameter_type",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "min_value",
+          "type": "numeric",
+          "nullable": true
+        },
+        {
+          "name": "max_value",
+          "type": "numeric",
+          "nullable": true
+        },
+        {
+          "name": "comparison_operator",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": "e14099f6-b41d-476e-94a7-954bdd37a575",
+          "site": "R2",
+          "product_brand": "Masse Blanche",
+          "parameter_type": "pH",
+          "min_value": null,
+          "max_value": "4.8",
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:13:26.170Z",
+          "updated_at": "2025-10-15T10:13:26.170Z"
+        },
+        {
+          "id": "027dd76c-82ad-4668-a84f-ed9c6c5d4844",
+          "site": "R2",
+          "product_brand": "Masse Blanche",
+          "parameter_type": "Entérobactéries",
+          "min_value": null,
+          "max_value": "10",
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:13:26.282Z",
+          "updated_at": "2025-10-15T10:13:26.282Z"
+        },
+        {
+          "id": "290b0a92-c7c1-47bc-b08e-7a1d2423fdd9",
+          "site": "R2",
+          "product_brand": "Masse Blanche",
+          "parameter_type": "Leuconostoc",
+          "min_value": null,
+          "max_value": "10",
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:13:26.282Z",
+          "updated_at": "2025-10-15T10:13:26.282Z"
+        },
+        {
+          "id": "ea0489a9-79d5-459e-9911-1cb181ba9145",
+          "site": "R2",
+          "product_brand": "DV non fermenté",
+          "parameter_type": "pH",
+          "min_value": null,
+          "max_value": "7.2",
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:00:16.420Z",
+          "updated_at": "2025-10-15T08:00:16.420Z"
+        },
+        {
+          "id": "b93ab510-37d7-4feb-b911-406576c2b1b2",
+          "site": "R2",
+          "product_brand": "DV non fermenté",
+          "parameter_type": "Levures/Moisissures (5j)",
+          "min_value": null,
+          "max_value": "100",
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:08:38.975Z",
+          "updated_at": "2025-10-15T10:08:38.975Z"
+        }
+      ]
+    },
+    "produits": {
+      "record_count": 0,
+      "column_count": 13,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "nom",
+          "type": "character varying",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "type_produit",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "actif",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "site_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "ph_seuil",
+          "type": "numeric",
+          "nullable": true
+        },
+        {
+          "name": "ph_unite",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "created_by",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "updated_by",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "sites",
+          "type": "jsonb",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "sample_forms": {
+      "record_count": 0,
+      "column_count": 6,
+      "columns": [
+        {
+          "name": "id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "sample_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "form_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "form_data",
+          "type": "jsonb",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        },
+        {
+          "name": "updated_at",
+          "type": "timestamp without time zone",
+          "nullable": true
+        }
+      ],
+      "sample_data": []
+    },
+    "samples": {
+      "record_count": 11,
+      "column_count": 48,
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false
+        },
+        {
+          "name": "number",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "product",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "ready_time",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "fabrication",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "dlc",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "smell",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "texture",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "taste",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "aspect",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "ph",
+          "type": "numeric",
+          "nullable": true
+        },
+        {
+          "name": "enterobacteria",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "yeast_mold",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "modified_at",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "modified_by",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "assigned_to",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "report_title",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "brand",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "analysis_type",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "analysis_delay",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "reading_day",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "notification_sent",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "reading_due_date",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "form_id",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "site",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "enterobacteria_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "yeast_mold_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "listeria_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "coliforms_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "staphylococcus_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "reading_comments",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "reading_technician",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "reading_date",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "escherichia_coli_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "total_flora_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "leuconostoc_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "yeast_mold_3j_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "yeast_mold_5j_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "lab_comment",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "of_value",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "resultat",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "aj_dlc",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "of_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "autoclave_number",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "grid_number",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "acidity",
+          "type": "numeric",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": "ea56d1a7-e5f4-473a-a4a9-fd57db2f29c3",
+          "number": "02",
+          "product": "SAS HYGIENE",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T11:14:29.719Z",
+          "modified_at": "2025-10-15T11:15:24.780Z",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-fpxafvg",
+          "site": "R2",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "sa",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T11:15:24.780Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 18,
+          "lab_comment": "sa",
+          "of_value": "",
+          "resultat": "Conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        },
+        {
+          "id": "3c87b353-9082-4d31-a621-e3001fe32011",
+          "number": "01",
+          "product": "PSM II",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T08:15:47.527Z",
+          "modified_at": "2025-10-15T08:17:36.735Z",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-zp2qdo1",
+          "site": "R1",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T08:17:36.735Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 192,
+          "lab_comment": "",
+          "of_value": "",
+          "resultat": "Non-conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        },
+        {
+          "id": "4992b43e-36d6-404e-8306-02b325f07116",
+          "number": "03",
+          "product": "Pompage",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T11:14:32.651Z",
+          "modified_at": "2025-10-15T11:15:24.780Z",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-fpxafvg",
+          "site": "R2",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T11:15:24.780Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 628,
+          "lab_comment": "",
+          "of_value": "",
+          "resultat": "Conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        },
+        {
+          "id": "de83a1ac-dfec-47b2-b5a5-2008c1f7a6ca",
+          "number": "01",
+          "product": "INTERIEUR CONDITIONNEUSE ATIA",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T08:37:13.486Z",
+          "modified_at": "2025-10-15T08:38:56.865Z",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-s3i9xkg",
+          "site": "R1",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T08:38:56.865Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 0,
+          "lab_comment": "",
+          "of_value": "",
+          "resultat": "Conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        },
+        {
+          "id": "4437faa0-fe0d-4adf-8a04-f83e0dd6ba9c",
+          "number": "01",
+          "product": "PSM II",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T11:02:33.830Z",
+          "modified_at": "2025-10-15T11:03:53.194Z",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-hdk17ta",
+          "site": "R1",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "Non Propre",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T11:03:53.194Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 4,
+          "lab_comment": "Non Propre",
+          "of_value": "",
+          "resultat": "Conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        }
+      ]
+    },
+    "sites": {
+      "record_count": 3,
+      "column_count": 4,
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false
+        },
+        {
+          "name": "site",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "nom",
+          "type": "character varying",
+          "nullable": true
+        },
+        {
+          "name": "numero",
+          "type": "character varying",
+          "nullable": true
+        }
+      ],
+      "sample_data": [
+        {
+          "id": "aa5d9160-2977-492d-823d-8e6d4dcc6a9d",
+          "site": "Laiterie Collet (R1)",
+          "nom": "R1",
+          "numero": "002"
+        },
+        {
+          "id": "c3a5cd25-ae20-4a85-a6d5-328c040f9d33",
+          "site": "Laiterie Baiko",
+          "nom": "BAIKO",
+          "numero": "005"
+        },
+        {
+          "id": "cd7045d8-fba6-47e8-b145-a2b88f454223",
+          "site": "Végétal Santé (R2)",
+          "nom": "R2",
+          "numero": "004"
+        }
+      ]
+    }
+  }
+}

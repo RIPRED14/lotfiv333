@@ -1,0 +1,461 @@
+{
+  "timestamp": "2025-10-15T16-59-35-166Z",
+  "tables": {
+    "samples": {
+      "exists": true,
+      "recordCount": 11,
+      "columns": [
+        "id",
+        "number",
+        "product",
+        "ready_time",
+        "fabrication",
+        "dlc",
+        "smell",
+        "texture",
+        "taste",
+        "aspect",
+        "ph",
+        "enterobacteria",
+        "yeast_mold",
+        "created_at",
+        "modified_at",
+        "modified_by",
+        "status",
+        "assigned_to",
+        "report_title",
+        "brand",
+        "analysis_type",
+        "analysis_delay",
+        "reading_day",
+        "notification_sent",
+        "reading_due_date",
+        "form_id",
+        "site",
+        "enterobacteria_count",
+        "yeast_mold_count",
+        "listeria_count",
+        "coliforms_count",
+        "staphylococcus_count",
+        "reading_comments",
+        "reading_technician",
+        "reading_date",
+        "escherichia_coli_count",
+        "total_flora_count",
+        "leuconostoc_count",
+        "yeast_mold_3j_count",
+        "yeast_mold_5j_count",
+        "lab_comment",
+        "of_value",
+        "resultat",
+        "aj_dlc",
+        "of_count",
+        "autoclave_number",
+        "grid_number",
+        "acidity"
+      ],
+      "sampleData": [
+        {
+          "id": "ea56d1a7-e5f4-473a-a4a9-fd57db2f29c3",
+          "number": "02",
+          "product": "SAS HYGIENE",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T11:14:29.719+00:00",
+          "modified_at": "2025-10-15T11:15:24.78+00:00",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-fpxafvg",
+          "site": "R2",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "sa",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T11:15:24.780Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 18,
+          "lab_comment": "sa",
+          "of_value": "",
+          "resultat": "Conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        },
+        {
+          "id": "3c87b353-9082-4d31-a621-e3001fe32011",
+          "number": "01",
+          "product": "PSM II",
+          "ready_time": "12:00",
+          "fabrication": "2025-10-14",
+          "dlc": "2025-10-15",
+          "smell": "N",
+          "texture": "N",
+          "taste": "N",
+          "aspect": "N",
+          "ph": null,
+          "enterobacteria": "",
+          "yeast_mold": "",
+          "created_at": "2025-10-15T08:15:47.527+00:00",
+          "modified_at": "2025-10-15T08:17:36.735+00:00",
+          "modified_by": "demo.technician",
+          "status": "archived",
+          "assigned_to": null,
+          "report_title": "Formulaire contrôle microbiologique – Air Statique",
+          "brand": "Air Statique",
+          "analysis_type": null,
+          "analysis_delay": null,
+          "reading_day": null,
+          "notification_sent": false,
+          "reading_due_date": null,
+          "form_id": "form-2025-10-15-zp2qdo1",
+          "site": "R1",
+          "enterobacteria_count": null,
+          "yeast_mold_count": null,
+          "listeria_count": null,
+          "coliforms_count": null,
+          "staphylococcus_count": null,
+          "reading_comments": "",
+          "reading_technician": "demo.technician",
+          "reading_date": "2025-10-15T08:17:36.735Z",
+          "escherichia_coli_count": null,
+          "total_flora_count": null,
+          "leuconostoc_count": null,
+          "yeast_mold_3j_count": null,
+          "yeast_mold_5j_count": 192,
+          "lab_comment": "",
+          "of_value": "",
+          "resultat": "Non-conforme",
+          "aj_dlc": "DLC",
+          "of_count": null,
+          "autoclave_number": null,
+          "grid_number": null,
+          "acidity": null
+        }
+      ]
+    },
+    "product_thresholds": {
+      "exists": true,
+      "recordCount": 62,
+      "columns": [
+        "id",
+        "site",
+        "product_brand",
+        "parameter_type",
+        "min_value",
+        "max_value",
+        "comparison_operator",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "sampleData": [
+        {
+          "id": "e14099f6-b41d-476e-94a7-954bdd37a575",
+          "site": "R2",
+          "product_brand": "Masse Blanche",
+          "parameter_type": "pH",
+          "min_value": null,
+          "max_value": 4.8,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:13:26.17+00:00",
+          "updated_at": "2025-10-15T10:13:26.17+00:00"
+        },
+        {
+          "id": "027dd76c-82ad-4668-a84f-ed9c6c5d4844",
+          "site": "R2",
+          "product_brand": "Masse Blanche",
+          "parameter_type": "Entérobactéries",
+          "min_value": null,
+          "max_value": 10,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T10:13:26.282+00:00",
+          "updated_at": "2025-10-15T10:13:26.282+00:00"
+        }
+      ]
+    },
+    "notifications": {
+      "exists": true,
+      "recordCount": 142,
+      "columns": [
+        "id",
+        "sample_id",
+        "sample_number",
+        "message",
+        "type",
+        "created_at",
+        "read"
+      ],
+      "sampleData": [
+        {
+          "id": "9821cbf3-9686-4714-8254-f81914dbe6cb",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "L'échantillon 01 () nécessite une analyse des entérobactéries (24h écoulées)",
+          "type": "warning",
+          "created_at": "2025-10-15T08:01:26.560337+00:00",
+          "read": false
+        },
+        {
+          "id": "256a0de4-f20e-469e-a516-f15b5f4aa8c1",
+          "sample_id": "156020b0-2ed7-493e-a283-6d439798e0a3",
+          "sample_number": "01",
+          "message": "URGENT: L'échantillon 01 () nécessite une analyse des levures/moisissures (5 jours écoulés)",
+          "type": "urgent",
+          "created_at": "2025-10-15T08:01:26.560337+00:00",
+          "read": false
+        }
+      ]
+    },
+    "air_static_locations": {
+      "exists": true,
+      "recordCount": 33,
+      "columns": [
+        "id",
+        "site",
+        "lieu",
+        "zone",
+        "volume_prelevement",
+        "limite_max",
+        "comparison_operator",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "sampleData": [
+        {
+          "id": 20,
+          "site": "R1",
+          "lieu": "PSM II",
+          "zone": "Blanche",
+          "volume_prelevement": 250,
+          "limite_max": 50,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:14:45.387+00:00",
+          "updated_at": "2025-10-15T08:15:00.875+00:00"
+        },
+        {
+          "id": 21,
+          "site": "R1",
+          "lieu": "SAS HYGIENE",
+          "zone": "Propre",
+          "volume_prelevement": 250,
+          "limite_max": 100,
+          "comparison_operator": "<",
+          "is_active": true,
+          "created_at": "2025-10-15T08:18:31.462+00:00",
+          "updated_at": "2025-10-15T08:18:31.462+00:00"
+        }
+      ]
+    },
+    "bacteries_types": {
+      "exists": true,
+      "recordCount": 9,
+      "columns": [
+        "id",
+        "nom",
+        "nom_technique",
+        "description",
+        "unite",
+        "actif",
+        "created_at"
+      ],
+      "sampleData": [
+        {
+          "id": "7bc3f2fd-1cbe-49b1-93d6-7d4d6c721cfb",
+          "nom": "Entérobactéries",
+          "nom_technique": "Enterobacteriaceae",
+          "description": "Famille de bactéries Gram-négatives - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T14:21:09.346219"
+        },
+        {
+          "id": "c7f40270-63bc-4b83-90d2-298a9d013228",
+          "nom": "Escherichia coli",
+          "nom_technique": "Escherichia coli",
+          "description": "Escherichia coli - Délai: 1j",
+          "unite": "UFC/g",
+          "actif": true,
+          "created_at": "2025-09-22T14:21:09.346219"
+        }
+      ]
+    },
+    "sites": {
+      "exists": true,
+      "recordCount": 3,
+      "columns": [
+        "id",
+        "site",
+        "nom",
+        "numero"
+      ],
+      "sampleData": [
+        {
+          "id": "aa5d9160-2977-492d-823d-8e6d4dcc6a9d",
+          "site": "Laiterie Collet (R1)",
+          "nom": "R1",
+          "numero": "002"
+        },
+        {
+          "id": "c3a5cd25-ae20-4a85-a6d5-328c040f9d33",
+          "site": "Laiterie Baiko",
+          "nom": "BAIKO",
+          "numero": "005"
+        }
+      ]
+    },
+    "audit_logs": {
+      "exists": true,
+      "recordCount": 196,
+      "columns": [
+        "id",
+        "table_name",
+        "record_id",
+        "action",
+        "old_values",
+        "new_values",
+        "user_id",
+        "ip_address",
+        "user_agent",
+        "session_id",
+        "timestamp",
+        "change_reason",
+        "change_category",
+        "impact_level"
+      ],
+      "sampleData": [
+        {
+          "id": "edeb3faa-d25c-4432-ad50-8bbcfffdb32b",
+          "table_name": "produits",
+          "record_id": "bcd05a8d-a0f0-49ac-9bb4-bdab8c65e01f",
+          "action": "DELETE",
+          "old_values": {
+            "id": "bcd05a8d-a0f0-49ac-9bb4-bdab8c65e01f",
+            "nom": "Lait UHT 1L",
+            "actif": true,
+            "sites": {
+              "id": "688e711f-a497-4600-a748-ad4aa3236b67",
+              "nom": "Laiterie Collet (R1)",
+              "actif": true,
+              "adresse": "Site de production principal",
+              "responsable": "Responsable R1"
+            },
+            "site_id": "688e711f-a497-4600-a748-ad4aa3236b67",
+            "ph_seuil": "< 7",
+            "ph_unite": "ph",
+            "created_at": "2025-09-22T14:21:09.346219",
+            "created_by": "admin",
+            "updated_at": "2025-09-22T14:21:09.346219",
+            "updated_by": null,
+            "description": "Lait UHT stérilisé 1 litre",
+            "type_produit": "lait"
+          },
+          "new_values": null,
+          "user_id": "user-1758547853623",
+          "ip_address": "146.247.91.252",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "session_id": "unknown",
+          "timestamp": "2025-09-22T14:28:07.976289",
+          "change_reason": "Suppression du produit",
+          "change_category": "PRODUCT_DELETION",
+          "impact_level": "HIGH"
+        },
+        {
+          "id": "ac08feae-9302-4358-95d9-6538be8fe5fe",
+          "table_name": "produits",
+          "record_id": "3fc19cc0-000d-4ed7-85e8-546ee8d30334",
+          "action": "DELETE",
+          "old_values": {
+            "id": "3fc19cc0-000d-4ed7-85e8-546ee8d30334",
+            "nom": "Yaourt Nature",
+            "actif": true,
+            "sites": {
+              "id": "688e711f-a497-4600-a748-ad4aa3236b67",
+              "nom": "Laiterie Collet (R1)",
+              "actif": true,
+              "adresse": "Site de production principal",
+              "responsable": "Responsable R1"
+            },
+            "site_id": "688e711f-a497-4600-a748-ad4aa3236b67",
+            "ph_seuil": "< 4.5",
+            "ph_unite": "ph",
+            "created_at": "2025-09-22T14:21:09.346219",
+            "created_by": "admin",
+            "updated_at": "2025-09-22T14:21:09.346219",
+            "updated_by": null,
+            "description": "Yaourt nature sans sucre",
+            "type_produit": "yaourt"
+          },
+          "new_values": null,
+          "user_id": "user-1758547853623",
+          "ip_address": "146.247.91.252",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+          "session_id": "unknown",
+          "timestamp": "2025-09-22T14:28:12.151582",
+          "change_reason": "Suppression du produit",
+          "change_category": "PRODUCT_DELETION",
+          "impact_level": "HIGH"
+        }
+      ]
+    }
+  },
+  "totalTables": 7,
+  "totalRecords": 456,
+  "errors": [
+    {
+      "table": "users",
+      "error": "Could not find the table 'public.users' in the schema cache"
+    },
+    {
+      "table": "forms",
+      "error": "Could not find the table 'public.forms' in the schema cache"
+    },
+    {
+      "table": "analyses",
+      "error": "Could not find the table 'public.analyses' in the schema cache"
+    },
+    {
+      "table": "reports",
+      "error": "Could not find the table 'public.reports' in the schema cache"
+    },
+    {
+      "table": "settings",
+      "error": "Could not find the table 'public.settings' in the schema cache"
+    },
+    {
+      "table": "permissions",
+      "error": "Could not find the table 'public.permissions' in the schema cache"
+    },
+    {
+      "table": "roles",
+      "error": "Could not find the table 'public.roles' in the schema cache"
+    }
+  ]
+}

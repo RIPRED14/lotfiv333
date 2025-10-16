@@ -1,0 +1,37 @@
+{
+  "timestamp": "2025-10-15T16-46-39-686Z",
+  "tables": {
+    "samples": {
+      "status": "success",
+      "records": 11,
+      "total": 11
+    },
+    "product_thresholds": {
+      "status": "success",
+      "records": 62,
+      "total": 62
+    },
+    "notifications": {
+      "status": "success",
+      "records": 142,
+      "total": 142
+    },
+    "air_static_locations": {
+      "status": "success",
+      "records": 33,
+      "total": 33
+    },
+    "bacteries_types": {
+      "status": "success",
+      "records": 9,
+      "total": 9
+    },
+    "sites": {
+      "status": "success",
+      "records": 3,
+      "total": 3
+    }
+  },
+  "totalMigrated": 260,
+  "errors": []
+}

@@ -1,0 +1,35 @@
+{
+  "migration_date": "2025-10-15T16:24:56.393Z",
+  "source_file": "supabase-full-data-2025-10-15T16-23-16-647Z.json",
+  "total_records_processed": 11,
+  "successful_inserts": 11,
+  "failed_inserts": 0,
+  "final_count_in_db": 11,
+  "errors": [],
+  "verification": {
+    "by_status": [
+      {
+        "status": "archived",
+        "count": "8"
+      },
+      {
+        "status": "analyses_en_cours",
+        "count": "2"
+      },
+      {
+        "status": "waiting_reading",
+        "count": "1"
+      }
+    ],
+    "by_result": [
+      {
+        "resultat": "Conforme",
+        "count": "5"
+      },
+      {
+        "resultat": "Non-conforme",
+        "count": "3"
+      }
+    ]
+  }
+}

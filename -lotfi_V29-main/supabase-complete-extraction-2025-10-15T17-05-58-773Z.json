@@ -1,0 +1,80 @@
+{
+  "timestamp": "2025-10-15T17-05-58-773Z",
+  "extraction_summary": {
+    "total_tables_attempted": 17,
+    "successful_extractions": 0,
+    "failed_extractions": 17,
+    "total_records": 0
+  },
+  "tables": {},
+  "errors": [
+    {
+      "table": "samples",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "product_thresholds",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "notifications",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "air_static_locations",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "bacteries_types",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "sites",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "audit_logs",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "change_history",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "form_bacteria",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "form_samples",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "product_bacteria",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "produits",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "sample_forms",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "ufc_count_levels",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "analyses",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "analyses_planned",
+      "error": "Invalid API key"
+    },
+    {
+      "table": "batch_numbers",
+      "error": "Invalid API key"
+    }
+  ]
+}
